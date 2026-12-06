@@ -32,13 +32,11 @@
 </tr>
 </table>
 
-## 👋 About Me
+<table width="100%"><tr><td bgcolor="#14213D"><h2><font color="#FFFFFF">👋 ABOUT ME</font></h2><font color="#E2E8F0">Cloud engineering • Infrastructure automation • Secure operations</font></td></tr></table>
 
-I am a Cloud & DevOps Engineer focused on building and operating Azure environments through Infrastructure as Code, CI/CD automation and practical cloud security controls.
+<table width="100%"><tr><td bgcolor="#111827"><font color="#F9FAFB">I am a Cloud & DevOps Engineer focused on building and operating Azure environments through Infrastructure as Code, CI/CD automation and practical cloud security controls.<br/><br/>My hands-on portfolio explores modular Terraform, Azure networking, AKS, PostgreSQL Flexible Server, GitHub Actions, Azure DevOps, IaC scanning and Azure observability.</font></td></tr></table>
 
-My hands-on portfolio explores modular Terraform, Azure networking, AKS, PostgreSQL Flexible Server, GitHub Actions, Azure DevOps, IaC scanning and Azure observability.
-
-## 🧭 Explore My Portfolio
+<table width="100%"><tr><td bgcolor="#4C1D95"><h2><font color="#FFFFFF">🧭 EXPLORE MY PORTFOLIO</font></h2><font color="#F3E8FF">Selected hands-on projects and engineering labs</font></td></tr></table>
 
 <table width="100%">
 <tr>
@@ -99,7 +97,7 @@ My hands-on portfolio explores modular Terraform, Azure networking, AKS, Postgre
 </tr>
 </table>
 
-## 🏛️ Architecture Focus
+<table width="100%"><tr><td bgcolor="#075985"><h2><font color="#FFFFFF">🏛️ ARCHITECTURE FOCUS</font></h2><font color="#E0F2FE">From source control to secure Azure operations</font></td></tr></table>
 
 ```mermaid
 flowchart TD
@@ -114,7 +112,7 @@ flowchart TD
     G --> J[Application Insights]
 ```
 
-## 🧰 Technology Toolbox
+<table width="100%"><tr><td bgcolor="#065F46"><h2><font color="#FFFFFF">🧰 TECHNOLOGY TOOLBOX</font></h2><font color="#D1FAE5">Cloud • IaC • CI/CD • Security • Containers • Observability</font></td></tr></table>
 
 <table width="100%">
 <tr><td bgcolor="#092B45"><b>☁️ Cloud</b></td><td>Microsoft Azure · Azure CLI · Azure Resource Manager</td></tr>
@@ -126,7 +124,7 @@ flowchart TD
 <tr><td bgcolor="#27272A"><b>⌨️ Scripting</b></td><td>PowerShell · Bash · Python</td></tr>
 </table>
 
-## 📊 GitHub Snapshot
+<table width="100%"><tr><td bgcolor="#9D174D"><h2><font color="#FFFFFF">📊 GITHUB SNAPSHOT</font></h2><font color="#FCE7F3">Activity, contribution and language overview</font></td></tr></table>
 
 <div align="center">
 <img src="https://github-profile-trophy.vercel.app/?username=rahulsharma582&theme=algolia&no-frame=true&no-bg=true&row=1&column=6" width="96%" alt="GitHub trophies"/>
@@ -139,7 +137,7 @@ flowchart TD
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=rahulsharma582&theme=tokyo-night&bg_color=071A2F&hide_border=true&area=true" width="96%" alt="Contribution graph"/>
 </div>
 
-## 🤝 Connect
+<table width="100%"><tr><td bgcolor="#9A3412"><h2><font color="#FFFFFF">🤝 CONNECT</font></h2><font color="#FFEDD5">Let’s connect and build reliable cloud platforms</font></td></tr></table>
 
 - **GitHub:** [@rahulsharma582](https://github.com/rahulsharma582)
 - **LinkedIn:** Add your public LinkedIn profile URL when ready.
