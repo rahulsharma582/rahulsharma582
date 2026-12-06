@@ -60,10 +60,10 @@ Cloud & DevOps Engineer focused on Azure infrastructure, Terraform-based Infrast
 
 | Project | Focus |
 |---|---|
-| [Azure Terraform Landing Zone](https://github.com/rahulsharma582/azure-terraform-landing-zone) | Modular Azure infrastructure, environment examples and architecture standards |
-| [DevSecOps Azure Pipelines](https://github.com/rahulsharma582/devsecops-azure-pipelines) | CI/CD validation, security scanning, plan artifacts and approval patterns |
-| [Azure Migration Blueprints](https://github.com/rahulsharma582/azure-migration-architecture-blueprints) | Migration strategy, wave planning, cutover and rollback runbooks |
-| [Azure FinOps & Observability](https://github.com/rahulsharma582/azure-finops-observability-automation) | Azure Monitor, tagging governance and read-only operations automation |
+| [Azure Terraform Landing Zone](https://github.com/rahulsharma582/-azure-terraform-foundation) | Modular Azure infrastructure, environment examples and architecture standards |
+| [DevSecOps Azure Pipelines](https://github.com/rahulsharma582/devsecops-pipeline-framework) | CI/CD validation, security scanning, plan artifacts and approval patterns |
+| [Azure Migration Blueprints](https://github.com/rahulsharma582/azure-architecture-blueprints) | Migration strategy, wave planning, cutover and rollback runbooks |
+| [Azure FinOps & Observability](https://github.com/rahulsharma582/azure-operations-finops-toolkit) | Azure Monitor, tagging governance and read-only operations automation |
 
 ## Architecture at a glance
 
