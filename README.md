@@ -1,119 +1,149 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:0078D4,100:00D2FF&height=190&section=header&text=Rahul%20Sharma&fontSize=48&fontColor=FFFFFF&animation=twinkling&fontAlignY=35" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:071A2F,30:0057B8,65:00B4D8,100:7B2FF7&text=RAHUL%20SHARMA&fontColor=FFFFFF&fontSize=54&fontAlignY=36&animation=twinkling&desc=AZURE%20CLOUD%20%7C%20DEVOPS%20%7C%20DEVSECOPS&descAlignY=57&descSize=17" width="100%" alt="Rahul Sharma Azure Cloud and DevOps banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=23&pause=1000&color=00D2FF&center=true&vCenter=true&width=900&lines=Cloud+%26+DevOps+Engineer;Azure+Infrastructure+%7C+Terraform+%7C+CI%2FCD" alt="Typing introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=2800&pause=900&color=00D2FF&center=true&vCenter=true&width=920&lines=Cloud+%26+DevOps+Engineer;Azure+Infrastructure+%7C+Terraform+%7C+CI%2FCD;DevSecOps+%7C+AKS+%7C+Cloud+Operations" alt="Animated role titles"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=1200&color=A78BFA&center=true&vCenter=true&width=900&lines=Infrastructure+as+Code+%7C+DevSecOps+%7C+Cloud+Operations;AKS+%7C+Azure+Monitor+%7C+Secure+Delivery" alt="Typing focus areas"/>
+<p>
+  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure"/>
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+  <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-rahulsharma582-181717?logo=github)](https://github.com/rahulsharma582)
-[![Azure](https://img.shields.io/badge/Cloud-Microsoft_Azure-0078D4?logo=microsoftazure)](#)
-[![Terraform](https://img.shields.io/badge/IaC-Terraform-7B42BC?logo=terraform)](#)
-[![Profile views](https://komarev.com/ghpvc/?username=rahulsharma582&style=flat&color=0078D4)](https://github.com/rahulsharma582)
+[![GitHub](https://img.shields.io/badge/GitHub-rahulsharma582-181717?style=flat-square&logo=github)](https://github.com/rahulsharma582)
+[![Profile views](https://komarev.com/ghpvc/?username=rahulsharma582&style=flat-square&color=blueviolet)](https://github.com/rahulsharma582)
 
 </div>
 
-## Executive Summary
-
-Cloud & DevOps Engineer focused on Azure infrastructure, Terraform-based Infrastructure as Code, CI/CD automation and cloud operations. Portfolio work covers modular Azure infrastructure, secure pipeline patterns, Kubernetes/AKS, PostgreSQL connectivity, and observability using Azure Monitor, Log Analytics and Application Insights.
+---
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td align="center" bgcolor="#092B45" width="25%"><b>☁️ CLOUD</b><br/><sub>Azure Infrastructure</sub></td>
+<td align="center" bgcolor="#172554" width="25%"><b>🏗️ IaC</b><br/><sub>Terraform Modules</sub></td>
+<td align="center" bgcolor="#3B0764" width="25%"><b>🔐 DEVSECOPS</b><br/><sub>Secure CI/CD</sub></td>
+<td align="center" bgcolor="#064E3B" width="25%"><b>📈 OPERATIONS</b><br/><sub>Monitoring & FinOps</sub></td>
+</tr>
+</table>
 
-### Azure Infrastructure
-- Terraform modules and environment separation
-- Resource groups, VNets and subnets
-- AKS and PostgreSQL Flexible Server patterns
+## 👋 About Me
+
+I am a Cloud & DevOps Engineer focused on building and operating Azure environments through Infrastructure as Code, CI/CD automation and practical cloud security controls.
+
+My hands-on portfolio explores modular Terraform, Azure networking, AKS, PostgreSQL Flexible Server, GitHub Actions, Azure DevOps, IaC scanning and Azure observability.
+
+## 🧭 Explore My Portfolio
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" bgcolor="#071A2F">
+
+### 🔵 Azure Terraform Foundation
+
+**Design and provision cloud infrastructure as code.**
+
+- Terraform root and reusable modules
+- Azure Resource Groups and networking patterns
+- Environment separation and secure state practices
+
+[**Open repository →**](https://github.com/rahulsharma582/-azure-terraform-foundation)
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" bgcolor="#101B3D">
 
-### DevSecOps
-- GitHub Actions and Azure DevOps
-- Terraform validation and plan review
-- tfsec, TFLint and Checkov security gates
+### 🟣 DevSecOps Pipeline Framework
+
+**Shift-left security in infrastructure delivery.**
+
+- Terraform format and validation
+- Checkov security scanning
+- Plan review, protected apply and drift concepts
+
+[**Open repository →**](https://github.com/rahulsharma582/devsecops-pipeline-framework)
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" bgcolor="#082F35">
 
-### Observability
-- Azure Monitor and Log Analytics
-- Application Insights
-- Diagnostic settings and alerting
+### 🟢 Azure Architecture Blueprints
+
+**Plan migrations with repeatable runbooks.**
+
+- Migration strategy decision matrix
+- Dependency-aware migration waves
+- Cutover, validation and rollback checklists
+
+[**Open repository →**](https://github.com/rahulsharma582/azure-architecture-blueprints)
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" bgcolor="#3B1D0A">
 
-### Cloud Operations
-- PowerShell, Bash and Azure CLI
-- RBAC, Azure Policy and governance
-- Migration, backup and recovery planning
+### 🟠 Azure Operations & FinOps
+
+**Improve visibility, governance and operations.**
+
+- Azure Monitor and Log Analytics patterns
+- Resource tagging governance
+- Read-only PowerShell audit automation
+
+[**Open repository →**](https://github.com/rahulsharma582/azure-operations-finops-toolkit)
 
 </td>
 </tr>
 </table>
 
-## Featured Enterprise Repositories & Architecture Projects
-
-| Project | Focus |
-|---|---|
-| [Azure Terraform Landing Zone](https://github.com/rahulsharma582/-azure-terraform-foundation) | Modular Azure infrastructure, environment examples and architecture standards |
-| [DevSecOps Azure Pipelines](https://github.com/rahulsharma582/devsecops-pipeline-framework) | CI/CD validation, security scanning, plan artifacts and approval patterns |
-| [Azure Migration Blueprints](https://github.com/rahulsharma582/azure-architecture-blueprints) | Migration strategy, wave planning, cutover and rollback runbooks |
-| [Azure FinOps & Observability](https://github.com/rahulsharma582/azure-operations-finops-toolkit) | Azure Monitor, tagging governance and read-only operations automation |
-
-## Architecture at a glance
+## 🏛️ Architecture Focus
 
 ```mermaid
 flowchart TD
-  DEV[Developer] --> SCM[GitHub repository]
-  SCM --> CI[GitHub Actions / Azure DevOps]
-  CI --> CHECKS[Terraform validation and security checks]
-  CHECKS --> PLAN[Reviewed infrastructure plan]
-  PLAN --> APPROVAL[Protected environment approval]
-  APPROVAL --> AZ[Azure infrastructure]
-  AZ --> OBS[Azure Monitor / Log Analytics / App Insights]
+    A[Developer] --> B[GitHub / Azure Repos]
+    B --> C[GitHub Actions / Azure DevOps]
+    C --> D[Terraform fmt and validate]
+    D --> E[Checkov / tfsec / TFLint]
+    E --> F[Plan review and approval]
+    F --> G[Azure Infrastructure]
+    G --> H[Azure Monitor]
+    G --> I[Log Analytics]
+    G --> J[Application Insights]
 ```
 
-## Technology Stack
+## 🧰 Technology Toolbox
 
-| Area | Technologies |
-|---|---|
-| Cloud | Microsoft Azure, Azure CLI |
-| IaC | Terraform |
-| CI/CD | GitHub Actions, Azure DevOps |
-| Security | tfsec, TFLint, Checkov, Azure RBAC, Azure Policy |
-| Containers | Docker, Kubernetes, AKS |
-| Data | Azure Database for PostgreSQL Flexible Server |
-| Monitoring | Azure Monitor, Log Analytics, Application Insights |
-| Scripting | PowerShell, Bash, Python |
+<table width="100%">
+<tr><td bgcolor="#092B45"><b>☁️ Cloud</b></td><td>Microsoft Azure · Azure CLI · Azure Resource Manager</td></tr>
+<tr><td bgcolor="#172554"><b>🏗️ Infrastructure as Code</b></td><td>Terraform · Modules · Remote State · Environment Variables</td></tr>
+<tr><td bgcolor="#3B0764"><b>🚀 CI/CD</b></td><td>GitHub Actions · Azure DevOps · YAML Pipelines · Approval Gates</td></tr>
+<tr><td bgcolor="#064E3B"><b>🛡️ Security</b></td><td>Checkov · tfsec · TFLint · Azure RBAC · Azure Policy</td></tr>
+<tr><td bgcolor="#083344"><b>📦 Containers</b></td><td>Docker · Kubernetes · AKS</td></tr>
+<tr><td bgcolor="#3F1D0B"><b>📊 Observability</b></td><td>Azure Monitor · Log Analytics · Application Insights</td></tr>
+<tr><td bgcolor="#27272A"><b>⌨️ Scripting</b></td><td>PowerShell · Bash · Python</td></tr>
+</table>
 
-## GitHub Activity
+## 📊 GitHub Snapshot
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=rahulsharma582&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="95%" alt="GitHub trophies"/>
+<img src="https://github-profile-trophy.vercel.app/?username=rahulsharma582&theme=algolia&no-frame=true&no-bg=true&row=1&column=6" width="96%" alt="GitHub trophies"/>
 <br/>
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=rahulsharma582&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0A1120" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=rahulsharma582&theme=tokyonight&hide_border=true&background=0A1120" alt="GitHub streak"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=rahulsharma582&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=071A2F" alt="GitHub statistics"/>
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=rahulsharma582&theme=tokyonight&hide_border=true&background=071A2F" alt="Contribution streak"/>
 <br/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahulsharma582&layout=compact&theme=tokyonight&hide_border=true&bg_color=0A1120" alt="Top languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahulsharma582&layout=compact&theme=tokyonight&hide_border=true&bg_color=071A2F" alt="Top languages"/>
 <br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rahulsharma582&theme=tokyo-night&bg_color=0A1120&hide_border=true" width="95%" alt="Contribution activity graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rahulsharma582&theme=tokyo-night&bg_color=071A2F&hide_border=true&area=true" width="96%" alt="Contribution graph"/>
 </div>
 
-## Connect
+## 🤝 Connect
 
-- GitHub: [@rahulsharma582](https://github.com/rahulsharma582)
-- LinkedIn: Add your public LinkedIn URL here
-- Email: Add a professional contact email here
+- **GitHub:** [@rahulsharma582](https://github.com/rahulsharma582)
+- **LinkedIn:** Add your public LinkedIn profile URL when ready.
 
 ---
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D2FF,50:0078D4,100:0A1120&height=110&section=footer" width="100%"/>
-
-*Build securely. Automate thoughtfully. Operate reliably.*
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:7B2FF7,45:00B4D8,100:071A2F" width="100%" alt="Colorful footer"/>
+<b>BUILD • AUTOMATE • SECURE • OBSERVE</b><br/>
+<sub>Learning through implementation. Designing for reliability.</sub>
 </div>
