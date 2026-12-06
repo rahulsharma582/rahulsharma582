@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:071A2F,30:0057B8,65:00B4D8,100:7B2FF7&text=RAHUL%20SHARMA&fontColor=FFFFFF&fontSize=54&fontAlignY=36&animation=twinkling&desc=AZURE%20CLOUD%20%7C%20DEVOPS%20%7C%20DEVSECOPS&descAlignY=57&descSize=17" width="100%" alt="Rahul Sharma Azure Cloud and DevOps banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:FF512F,22:DD2476,48:7B2FF7,72:00B4D8,100:00C853&text=RAHUL%20SHARMA&fontColor=FFFFFF&fontSize=54&fontAlignY=36&animation=twinkling&desc=AZURE%20CLOUD%20%7C%20DEVOPS%20%7C%20DEVSECOPS&descAlignY=57&descSize=17" width="100%" alt="Rahul Sharma Azure Cloud and DevOps banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=2800&pause=900&color=00D2FF&center=true&vCenter=true&width=920&lines=Cloud+%26+DevOps+Engineer;Azure+Infrastructure+%7C+Terraform+%7C+CI%2FCD;DevSecOps+%7C+AKS+%7C+Cloud+Operations" alt="Animated role titles"/>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=2800&pause=900&color=FFEA00&center=true&vCenter=true&width=920&lines=Cloud+%26+DevOps+Engineer;Azure+Infrastructure+%7C+Terraform+%7C+CI%2FCD;DevSecOps+%7C+AKS+%7C+Cloud+Operations" alt="Animated role titles"/>
 
 <p>
   <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure"/>
@@ -10,6 +10,10 @@
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
   <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps"/>
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
 </p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-rahulsharma582-181717?style=flat-square&logo=github)](https://github.com/rahulsharma582)
@@ -21,10 +25,10 @@
 
 <table width="100%">
 <tr>
-<td align="center" bgcolor="#092B45" width="25%"><b>☁️ CLOUD</b><br/><sub>Azure Infrastructure</sub></td>
-<td align="center" bgcolor="#172554" width="25%"><b>🏗️ IaC</b><br/><sub>Terraform Modules</sub></td>
-<td align="center" bgcolor="#3B0764" width="25%"><b>🔐 DEVSECOPS</b><br/><sub>Secure CI/CD</sub></td>
-<td align="center" bgcolor="#064E3B" width="25%"><b>📈 OPERATIONS</b><br/><sub>Monitoring & FinOps</sub></td>
+<td align="center" bgcolor="#075985" width="25%"><b>☁️ CLOUD</b><br/><sub>Azure Infrastructure</sub></td>
+<td align="center" bgcolor="#5B21B6" width="25%"><b>🏗️ IaC</b><br/><sub>Terraform Modules</sub></td>
+<td align="center" bgcolor="#BE185D" width="25%"><b>🔐 DEVSECOPS</b><br/><sub>Secure CI/CD</sub></td>
+<td align="center" bgcolor="#047857" width="25%"><b>📈 OPERATIONS</b><br/><sub>Monitoring & FinOps</sub></td>
 </tr>
 </table>
 
@@ -143,7 +147,7 @@ flowchart TD
 ---
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:7B2FF7,45:00B4D8,100:071A2F" width="100%" alt="Colorful footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:00C853,25:00B4D8,50:7B2FF7,75:DD2476,100:FF512F" width="100%" alt="Colorful footer"/>
 <b>BUILD • AUTOMATE • SECURE • OBSERVE</b><br/>
 <sub>Learning through implementation. Designing for reliability.</sub>
 </div>
